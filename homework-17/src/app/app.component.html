@@ -1,0 +1,47 @@
+<header class="site-header" id="home">
+  <div class="container header-content">
+    <a class="brand" href="#home">{{ companyName }}</a>
+    <nav aria-label="Главное меню">
+      <a href="#home">Главная</a>
+      <a href="#guide">Про гида</a>
+      <a href="#program">Программа тура</a>
+      <a href="#price">Стоимость</a>
+      <a href="#blog">Блог</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="consultation" type="button">Консультация</button>
+  </div>
+</header>
+
+<main class="hero">
+  <div class="container hero-content">
+    <h1>Насладись прогулкой в горах<br class="desktop-break"> с командой единомышленников</h1>
+    <form class="tour-form" aria-label="Поиск программы тура">
+      <div class="field">
+        <select aria-label="Локация для тура" aria-describedby="location-hint">
+          <option value="" selected disabled>Локация для тура</option>
+          <option>Алтай</option>
+          <option>Кавказ</option>
+        </select>
+        <small id="location-hint">выберите из списка</small>
+      </div>
+      <div class="field">
+        <label class="date-field">
+          <span>Дата похода</span>
+          <input type="date" aria-describedby="date-hint">
+        </label>
+        <small id="date-hint">укажите дату</small>
+      </div>
+      <div class="field">
+        <select aria-label="Участники" aria-describedby="participants-hint">
+          <option value="" selected disabled>Участники</option>
+          <option>1 человек</option>
+          <option>2 человека</option>
+          <option>3 и более</option>
+        </select>
+        <small id="participants-hint">выберите из списка</small>
+      </div>
+      <button class="search-button" type="button">Найти программу</button>
+    </form>
+  </div>
+</main>
