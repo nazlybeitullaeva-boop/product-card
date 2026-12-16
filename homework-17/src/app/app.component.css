@@ -211,6 +211,10 @@ button:hover {
     display: none;
   }
 
+  h1 {
+    overflow-wrap: anywhere;
+  }
+
   .tour-form {
     grid-template-columns: 1fr;
   }
