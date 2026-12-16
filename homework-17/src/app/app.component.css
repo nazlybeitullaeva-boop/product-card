@@ -1,6 +1,7 @@
 :host {
   display: block;
   color: #fdfdfd;
+  background: #304c58 url('/mountain-ridges.jpg') center / cover no-repeat;
 }
 
 .container {
@@ -9,7 +10,7 @@
 }
 
 .site-header {
-  background: #39434e;
+  background: #3a424eee;
 }
 
 .header-content,
@@ -20,7 +21,7 @@ nav {
 }
 
 .header-content {
-  min-height: 100px;
+  min-height: 120px;
   justify-content: space-between;
 }
 
@@ -31,25 +32,29 @@ nav a {
 }
 
 .brand {
-  font-size: 15px;
+  display: grid;
+  justify-items: center;
+  width: 138px;
+  flex: 0 0 auto;
+  font-size: 17px;
   font-weight: 700;
-  letter-spacing: 0.26em;
+  letter-spacing: 0.31em;
   white-space: nowrap;
 }
 
 .brand::before {
   display: block;
   width: 100%;
-  height: 28px;
-  margin-bottom: 5px;
-  background: currentColor;
-  clip-path: polygon(0 90%, 32% 32%, 46% 52%, 64% 0, 100% 92%, 73% 70%, 63% 28%, 48% 71%, 32% 52%);
+  aspect-ratio: 105 / 23;
+  margin-bottom: 7px;
+  background: url('/mountain-mark.png') center / contain no-repeat;
   content: '';
 }
 
 nav {
   flex-wrap: wrap;
-  font-weight: 500;
+  font-size: 18px;
+  font-weight: 600;
 }
 
 nav a:hover {
@@ -66,6 +71,7 @@ button {
 }
 
 .consultation {
+  min-width: 158px;
   background: #fdfdfd;
   color: #1a3e3e;
 }
@@ -73,28 +79,28 @@ button {
 .hero {
   display: grid;
   align-items: end;
-  min-height: max(620px, calc(min(100svh, 985px) - 100px));
-  padding-block: 100px clamp(36px, 8vh, 85px);
-  background: linear-gradient(180deg, #162e3e25 5%, #102c37a8 100%),
-    #304c58 url('/mountain-ridges.jpg') center / cover no-repeat;
+  min-height: max(540px, calc(min(100svh, 985px) - 120px));
+  padding-block: 80px clamp(36px, 8.2vh, 82px);
 }
 
 h1 {
-  margin: 0 0 38px;
+  max-width: 1080px;
+  margin: 0 0 41px;
   font-size: clamp(26px, 3.3vw, 50px);
-  font-weight: 500;
-  line-height: 1.35;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
 }
 
 .tour-form {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(156px, 213px);
   align-items: start;
-  gap: 20px;
-  padding: clamp(20px, 3vw, 40px);
+  gap: 24px;
+  padding: clamp(20px, 3vw, 40px) clamp(20px, 3vw, 42px);
   border-radius: 8px;
-  background: #75909a55;
+  background: #ffffff33;
   backdrop-filter: blur(7px);
 }
 
@@ -107,12 +113,12 @@ h1 {
 select,
 .date-field {
   width: 100%;
-  min-height: 48px;
+  min-height: 52px;
   padding: 8px 12px;
   border: 1px solid #fdfdfda6;
   border-radius: 7px;
   color: inherit;
-  background: #1c303874;
+  background: transparent;
   color-scheme: dark;
 }
 
@@ -137,13 +143,17 @@ option {
   color: inherit;
 }
 
+.date-field input:invalid:not(:focus)::-webkit-datetime-edit {
+  color: transparent;
+}
+
 small {
   padding-inline: 5px;
   font-size: 13px;
 }
 
 .search-button {
-  min-height: 48px;
+  min-height: 52px;
   color: #fdfdfd;
   background: #1a3e3e;
 }
@@ -157,7 +167,7 @@ button:hover {
   outline-offset: 3px;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .header-content {
     flex-wrap: wrap;
     padding-block: 14px;
@@ -180,6 +190,16 @@ button:hover {
 
   nav {
     font-size: 14px;
+  }
+
+  .brand {
+    width: 108px;
+    font-size: 13px;
+  }
+
+  .consultation {
+    min-width: 0;
+    padding-inline: 14px;
   }
 
   .hero {
